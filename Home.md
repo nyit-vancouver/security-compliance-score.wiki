@@ -60,11 +60,13 @@ The project relies on the fact that Microsoft Cloud Services consume Graph API i
 
 In this project, we went through massive documentation on the topics of Microsoft 365, Azure AD and Microsoft Graph, trying to figure out security checks (cases) regarding policies, configurations, and settings from Microsoft 365 applications. The data we fetch from the cloud includes users’ information, device information, conditional policies saved on the cloud, etc. We categorized our security cases into the following three areas:
 •	Identity Security
+
 •	Device Security 
 
-![image](https://user-images.githubusercontent.com/119719673/205746282-b32928fb-612d-4134-be36-3f2f0d222359.png)
+![image](https://user-images.githubusercontent.com/119719673/205758865-74d50105-ff11-43d3-a774-b9ebe198a8fa.png)
  
 •	Data Security
+
 For each security case, we nailed down the specific Graph API to find possible security data according to security cases. We use Graph API “Get all users in the organization” (https://graph.microsoft.com/beta/users) to find out basic employee information and security information, such as if the multifactor service is enabled or not. We use Graph API “Get all Conditional Access policies” https://graph.microsoft.com/v1.0/identity/conditionalAccess/policies) to query all conditional policies set in place, such as the block legacy authentication policy. We use Graph API “Get secure scores” (https://graph.microsoft.com/beta/security/secureScores?$top=1) to get a non-real-time update comprehensive security output, such as the user risk policy. By extracting data from Microsoft Graph, we constructed security rules as security testing cases for this project. 
 
 IV.	APPLICATION CONFIGURATION
