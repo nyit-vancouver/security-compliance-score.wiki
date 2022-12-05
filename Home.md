@@ -72,6 +72,7 @@ First, we register a new application in the Azure portal that is needed to grant
 
 It is essential to mention that most of our research involved using the tool Microsoft Graph Explorer. We basically communicate with Graph API, from which we extract relevant data. We need Microsoft Graph to grant our “Security and Compliance Score” app Read permissions. To achieve this, we can go to API permissions in the Azure portal and request the permissions needed. 
 
+![image](https://user-images.githubusercontent.com/119719673/205757509-b100f1fb-6b59-4265-aca7-9e6849e5902c.png)
 
 There are several ways to use the new project application, which are supported by the Microsoft Authentication Library (MSAL).  The documentation (https://learn.microsoft.com/en-us/azure/active-directory/develop/msal-authentication-flows) clearly explains the authentication scenarios, and for this project, we are looking at using the Client credentials method, which is often referred to as daemons or service accounts, compared to user accounts that are needed to authenticate manually. To achieve the Client credentials authentication, we can either configure it using certificates (more secure) or Application secrets. This project used the Application secrets method. 
 
@@ -84,6 +85,9 @@ Now, we have completed all basic configurations for our new application, “Secu
 
 V.	CODE IMPLEMENTATION AND OUTPUT
 Ideally, developing a user-friendly UI will be more attractive; for now, we only implemented as command line interface (CLI) to show the functional prototype. We use C# Code for all the programming work. 
+
+![image](https://user-images.githubusercontent.com/119719673/205757752-8f534b21-9ac6-4795-9643-6b99a85e6f5d.png)
+
 
 In this project, we have implemented ten security cases from the best practices on Microsoft 365 tenant security, including 
 •	MFA enabled
